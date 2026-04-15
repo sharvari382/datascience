@@ -1,3 +1,6 @@
+
+
+
 string = input("Enter string: ")
 
 if string == string[::-1]:
